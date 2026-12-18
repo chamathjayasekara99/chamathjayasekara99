@@ -2,7 +2,7 @@
 
 ## DevOps Engineer | Cloud Infrastructure Specialist | Kafka Expert
 
-I'm a DevOps Engineer at **H-Town Technologies**, specializing in cloud infrastructure, CI/CD automation, and distributed systems. Based in Sri Lanka, I'm passionate about building scalable, resilient systems and streamlining deployment processes across multiple platforms.
+I'm a DevOps Engineer, specializing in cloud infrastructure, CI/CD automation, and distributed systems. Based in Sri Lanka, I'm passionate about building scalable, resilient systems and streamlining deployment processes across multiple platforms.
 
 ### 🚀 What I Do
 
@@ -15,7 +15,7 @@ I'm a DevOps Engineer at **H-Town Technologies**, specializing in cloud infrastr
 
 ### 💼 Current Role
 
-**DevOps Engineer @ H-Town Technologies**
+**DevOps Engineer**
 
 - Architecting multi-platform CI/CD pipelines (iOS, Android, Windows, Mac)
 - Managing Azure Kubernetes Service (AKS) cluster deployments
